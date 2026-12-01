@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "israeli-telecom-comparator": {
+      "source": "skills-il/communication",
+      "sourceType": "github",
+      "computedHash": "60a6d682c85aae2e966f3e5fe6e8c22ed08c54d966b10e756837193f6379e299"
+    }
+  }
+}
