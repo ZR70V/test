@@ -23,7 +23,7 @@ Use the Makefile targets from the repo root:
 - `make test` - runs `go test -v ./...` (verified passing).
 - `make run` - runs `go run main.go`. This makes a real API call and needs `OPENROUTER_API_KEY`.
 - `make fmt` - runs `go fmt ./...`.
-- `make lint` - runs `golangci-lint run ./...`. **Currently fails** with 2 staticcheck findings (SA5011, possible nil pointer dereference) in `client/openrouter_test.go`, one reported at line 22. Fix these before relying on the target in CI.
+- `make lint` - runs `golangci-lint run ./...` (currently 0 issues).
 - `make clean` - removes `bin/` and runs `go clean`.
 
 Plain Go equivalents also work: `go vet ./...` (currently clean), `gofmt -l .` (currently no output).
@@ -47,4 +47,4 @@ Plain Go equivalents also work: `go vet ./...` (currently clean), `gofmt -l .` (
 ## Git
 
 - Develop on `claude/optimistic-cray-6pmrip` unless told otherwise.
-- Before committing, run `make test` and `go vet ./...`. Run `make lint` as well, but expect it to fail until the staticcheck findings above are fixed.
+- Before committing, run `make test`, `make lint` and `go vet ./...`.

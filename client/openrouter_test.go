@@ -17,7 +17,7 @@ func TestNewClientWithEmptyAPIKey(t *testing.T) {
 func TestNewClientWithProvidedAPIKey(t *testing.T) {
 	c := New("test-api-key")
 	if c == nil {
-		t.Errorf("expected client to be created")
+		t.Fatalf("expected client to be created")
 	}
 	if c.anthropic == nil {
 		t.Errorf("expected anthropic client to be initialized")
